@@ -1,6 +1,11 @@
 ---
 // Pandit Duraiswami Aiyangar's publications (his bibliography), shown from his box on the Family page.
 import bio from '../data/biography.json';
+import pdfs from '../data/pdfs.json';
+import { link } from '../lib/url';
+
+// Book scans (copied from the Vaidyacharya site), placed under the entry whose text contains `match`.
+const booksFor = (text: string) => pdfs.filter((p) => p.match && text.includes(p.match));
 
 const { bibliography } = bio;
 ---
@@ -18,10 +23,19 @@ const { bibliography } = bio;
             <li>
               <span set:html={it.text} />
               {it.note && <span class="note" set:html={it.note} />}
+              {booksFor(it.text).map((p) => (
+                <span class="book">
+                  <span class="book-info">{p.label && <strong>{p.label}. </strong>}PDF, {p.pages} pages, {p.size}.</span>
+                  <span class="book-links">
+                    <a href={link(p.file)} target="_blank" rel="noopener">Read online{p.english && ' – English'}</a>
+                    <a href={link(p.file)} download>Download PDF{p.english && ' – English'}</a>
+                  </span>
+                </span>
+              ))}
             </li>
           ))}
         </ol>
-        {g.footnote && <p class="footnote">{g.footnote}</p>}
+        {g.footnote && <p class="footnote" set:html={g.footnote} />}
       </section>
     ))}
   </div>
@@ -61,6 +75,31 @@ const { bibliography } = bio;
     display: block;
     margin-top: 4px;
     color: var(--muted);
+  }
+  .book {
+    display: block;
+    margin-top: 8px;
+  }
+  .book-info {
+    display: block;
+    color: var(--muted);
+  }
+  .book-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5em;
+    margin-top: 0.3em;
+  }
+  .book-links a {
+    padding: 0.2em 0.7em;
+    border: 1px solid var(--accent);
+    border-radius: 4px;
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .book-links a:hover {
+    background: var(--accent);
+    color: #fff;
   }
   .footnote {
     margin-top: 12px;

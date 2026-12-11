@@ -90,6 +90,12 @@ const byYear = (pubs: any[]) => {
                   <li>
                     {pub.url ? <a href={link(pub.url)} target="_blank" rel="noopener">{pub.title}</a> : <cite>{pub.title}</cite>}
                     {pub.venue && <span class="pub-meta">{pub.venue}</span>}
+                    {pub.book && (
+                      <span class="book-links">
+                        <a href={link(pub.book)} target="_blank" rel="noopener">Read online</a>
+                        <a href={link(pub.book)} download>Download PDF</a>
+                      </span>
+                    )}
                     {pub.pdf && (
                       <object class="pub-pdf" data={`${link(pub.pdf)}#navpanes=0&view=FitH`} type="application/pdf" aria-label={pub.title}>
                         <p class="fallback">Your browser can’t show the PDF here. <a href={link(pub.pdf)}>Open it (PDF)</a>.</p>
@@ -672,6 +678,24 @@ const byYear = (pubs: any[]) => {
     display: block;
     font-style: italic;
     color: var(--muted);
+  }
+  .book-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5em;
+    margin-top: 0.4em;
+  }
+  .pub-list .book-links a {
+    padding: 0.2em 0.7em;
+    border: 1px solid var(--accent);
+    border-radius: 4px;
+    color: var(--accent);
+    font-size: 0.9em;
+  }
+  .pub-list .book-links a:hover {
+    background: var(--accent);
+    color: #fff;
+    text-decoration: none;
   }
   .pub-pdf {
     display: block;

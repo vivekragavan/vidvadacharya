@@ -4390,10 +4390,10 @@
               "name": "Dr. Nilima Ragavan",
               "publications": [
                 {
-                    "title": "Racial and Ethnic Disparities in Prevalence and Outcomes of Major Congenital Malformations Among U.S. Neonates",
-                    "venue": "Hot Topics in Neonatology, National Harbor, Maryland (poster, Dec 8), with S. Das, T. Truong, A. Yarlagadda and others",
-                    "year": "2026",
-                    "url": "https://ce.nemours.org/sites/default/files/media/2026-11/Racial%20and%20Ethnic%20Disparities%20in%20Prevalence%20and%20Outcomes%20of%20Major%20Congenital%20Malformations%20Among%20U.S.%20Neonates%20-%20Monitor%20J.pdf"
+                  "title": "Racial and Ethnic Disparities in Prevalence and Outcomes of Major Congenital Malformations Among U.S. Neonates",
+                  "venue": "Hot Topics in Neonatology, National Harbor, Maryland (poster, Dec 8), with S. Das, T. Truong, A. Yarlagadda and others",
+                  "year": "2026",
+                  "url": "https://ce.nemours.org/sites/default/files/media/2026-11/Racial%20and%20Ethnic%20Disparities%20in%20Prevalence%20and%20Outcomes%20of%20Major%20Congenital%20Malformations%20Among%20U.S.%20Neonates%20-%20Monitor%20J.pdf"
                 },
                 {
                   "title": "Implementing aEEG in a Level II NICU: Enhancing Neurologic Outcomes in a Community-Based Setting",
@@ -5799,7 +5799,7 @@
                       "title": "Outlines of Indian Philosophy",
                       "venue": "Book · Theosophical Publishing House (Urdu translation, Osmania University, 1932)",
                       "year": "1909",
-                      "url": "https://archive.org/details/outlinesofindian00srinrich"
+                      "book": "/books/outlines-of-indian-philosophy.pdf"
                     },
                     {
                       "title": "Death or Life: A Plea for the Vernaculars",
@@ -5815,7 +5815,7 @@
                       "title": "History of the Indian People: Life in Ancient India in the Age of the Mantras",
                       "venue": "Book · Srinivasa Varadachari & Co.",
                       "year": "1912",
-                      "url": "https://archive.org/details/historyofindianp00srinrich"
+                      "book": "/books/history-of-the-indian-people.pdf"
                     },
                     {
                       "title": "The Shiva-sutra-vimarsini of Kshemaraja",
@@ -5830,22 +5830,26 @@
                     {
                       "title": "The Stone Age in India",
                       "venue": "Book · Government Press, Madras",
-                      "year": "1926"
+                      "year": "1926",
+                      "book": "/books/stone-age-in-india.pdf"
                     },
                     {
                       "title": "History of the Tamils from the Earliest Times to 600 A.D.",
                       "venue": "Book",
-                      "year": "1929"
+                      "year": "1929",
+                      "book": "/books/history-of-the-tamils.pdf"
                     },
                     {
                       "title": "A Short History of India",
                       "venue": "Book, with John Willatt · Oxford University Press",
-                      "year": "1929"
+                      "year": "1929",
+                      "url": "https://archive.org/details/rbanms.28380.shorthistoryofin0000lieu"
                     },
                     {
                       "title": "Bhoja Raja",
                       "venue": "Book · Methodist Publishing House",
-                      "year": "1931"
+                      "year": "1931",
+                      "book": "/books/bhoja-raja.pdf"
                     },
                     {
                       "title": "Advanced History of India (Hindu Period)",
@@ -5855,7 +5859,8 @@
                     },
                     {
                       "title": "Pre-Aryan Tamil Culture",
-                      "venue": "Book (reprinted by Asian Educational Services, 1985)"
+                      "venue": "Book (reprinted by Asian Educational Services, 1985)",
+                      "url": "https://archive.org/details/in.ernet.dli.2015.490187"
                     },
                     {
                       "title": "First Steps in Tamil",

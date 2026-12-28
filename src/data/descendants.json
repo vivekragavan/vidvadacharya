@@ -4466,6 +4466,24 @@
                 "name": "Dr. Maya Ragavan",
                 "publications": [
                   {
+                    "title": "Healing-Centered Systems for Child Health",
+                    "venue": "Pediatr Clin North Am",
+                    "year": "2026",
+                    "url": "https://doi.org/10.1016/j.pcl.2026.11.007"
+                  },
+                  {
+                    "title": "Associations Between Adolescent Relationship Abuse on Social Media and Social Media Use",
+                    "venue": "Pediatrics Open Science",
+                    "year": "2026",
+                    "url": "https://doi.org/10.1542/pedsos.2026-001876"
+                  },
+                  {
+                    "title": "Needles in Haystacks: A Scoping Review of Community Engagement in Neurology Research",
+                    "venue": "Neurology Open Access",
+                    "year": "2026",
+                    "url": "https://doi.org/10.1212/wn9.0000000000000094"
+                  },
+                  {
                     "title": "Racial and Ethnic Discrimination and Unmet Health Care Needs Among Latino/a Adolescents",
                     "venue": "J Adolesc Health",
                     "year": "2026",
@@ -4772,6 +4790,12 @@
                     "url": "https://doi.org/10.1016/j.drugalcdep.2024.111461"
                   },
                   {
+                    "title": "Needles in Haystacks: A Cross-Sectional Study of Community-Engaged Research in High-Impact General Neurology Journals",
+                    "venue": "Neurology (conference abstract)",
+                    "year": "2025",
+                    "url": "https://doi.org/10.1212/wnl.0000000000211029"
+                  },
+                  {
                     "title": "Prioritizing caregiver mental health to promote child health",
                     "venue": "Pediatr Res",
                     "year": "2024",
@@ -4910,6 +4934,12 @@
                     "url": "https://doi.org/10.1016/s0735-1097(24)03649-0"
                   },
                   {
+                    "title": "The Association of Social Determinants of Health on Outcomes in Pediatric Patients With Supraventricular Tachycardia",
+                    "venue": "Heart Rhythm (conference abstract)",
+                    "year": "2024",
+                    "url": "https://doi.org/10.1016/j.hrthm.2024.03.1298"
+                  },
+                  {
                     "title": "COVID-19 Pandemic Impact on United States Intimate Partner Violence Organizations: Administrator Perspectives",
                     "venue": "J Fam Violence",
                     "year": "2023",
@@ -4968,6 +4998,12 @@
                     "venue": "JAMA Pediatr",
                     "year": "2023",
                     "url": "https://doi.org/10.1001/jamapediatrics.2022.3828"
+                  },
+                  {
+                    "title": "Adolescent Relationship Abuse Education and Prevention in Pediatric Primary Care: Provider, Adolescent, and Parent Perspectives",
+                    "venue": "Journal of Adolescent Health (conference abstract)",
+                    "year": "2023",
+                    "url": "https://doi.org/10.1016/j.jadohealth.2022.11.221"
                   },
                   {
                     "title": "COVID-19 Information Sources for Black and Latine Communities: A Community Co-created Survey",
@@ -5283,7 +5319,7 @@
                   }
                 ],
                 "note": "Pediatrician and health services researcher at the University of Pittsburgh.",
-                "source": "Peer-reviewed papers indexed in PubMed, plus conference abstracts, book chapters and other articles from Crossref, November 2026.",
+                "source": "Peer-reviewed papers indexed in PubMed, plus conference abstracts, book chapters and other articles from Crossref, December 2026.",
                 "link": "https://pubmed.ncbi.nlm.nih.gov/?term=Ragavan+Maya%5BFull+Author+Name%5D&sort=date",
                 "linkLabel": "See the full, up-to-date list on PubMed"
               },

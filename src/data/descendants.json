@@ -5328,6 +5328,12 @@
                 "name": "Dr. Meera Ragavan",
                 "publications": [
                   {
+                    "title": "Association of Primary Care Utilization and Lung Cancer Screening Eligibility With an Emergency Department Diagnosis of Lung Cancer Within an Integrated Health System",
+                    "venue": "JCO Oncol Pract",
+                    "year": "2026",
+                    "url": "https://doi.org/10.1200/OP-26-00865"
+                  },
+                  {
                     "title": "Sociodemographic Disparities in Oncology Clinical Trial Enrollment in an Integrated Health System",
                     "venue": "JAMA Netw Open",
                     "year": "2026",
@@ -5380,6 +5386,36 @@
                     "venue": "JCO Oncology Practice (conference abstract)",
                     "year": "2026",
                     "url": "https://doi.org/10.1200/op.2026.22.10_suppl.11"
+                  },
+                  {
+                    "title": "The Prevalence and Impact of Treatment Modifications Among Patients With EGFR Mutated NSCLC Prescribed Osimertinib: A Real-World Cohort Study",
+                    "venue": "Journal of Thoracic Oncology (conference abstract)",
+                    "year": "2026",
+                    "url": "https://doi.org/10.1016/j.jtho.2026.104709"
+                  },
+                  {
+                    "title": "Building a real-time cancer data mart (CDM) for an integrated health system, leveraging traditional natural language processing (NLP) methods, curated data sources, and large language models (LLMs)",
+                    "venue": "Journal of Clinical Oncology (conference abstract)",
+                    "year": "2026",
+                    "url": "https://doi.org/10.1200/jco.2026.44.16_suppl.e13654"
+                  },
+                  {
+                    "title": "Utilizing large language models for lung cancer patient education compared to publicly available information",
+                    "venue": "Journal of Clinical Oncology (conference abstract)",
+                    "year": "2026",
+                    "url": "https://doi.org/10.1200/jco.2026.44.16_suppl.9019"
+                  },
+                  {
+                    "title": "Improving clinical trial enrollment rates among patients with operable invasive breast cancers: An ASCO Quality Training Program initiative",
+                    "venue": "Journal of Clinical Oncology (conference abstract)",
+                    "year": "2026",
+                    "url": "https://doi.org/10.1200/jco.2026.44.16_suppl.e23305"
+                  },
+                  {
+                    "title": "Improving clinical trial enrollment rates among patients with operable invasive breast cancers: An ASCO Quality Training Program initiative",
+                    "venue": "JCO Oncology Practice (conference abstract)",
+                    "year": "2026",
+                    "url": "https://doi.org/10.1200/op.2026.22.10_suppl.610"
                   },
                   {
                     "title": "The role of targetable biomarker alterations in overall survival for non-small cell lung cancer (NSCLC) in a large integrated health system",
@@ -5436,6 +5472,30 @@
                     "url": "https://doi.org/10.1200/jco.2025.43.16_suppl.e13756"
                   },
                   {
+                    "title": "Integrating Biomarker Testing in Early-Stage Lung Cancer With a Nurse-Led Multidisciplinary Approach Using the 4R Oncology Model",
+                    "venue": "Journal of Thoracic Oncology (conference abstract)",
+                    "year": "2025",
+                    "url": "https://doi.org/10.1016/j.jtho.2025.09.742"
+                  },
+                  {
+                    "title": "Bolstering access to clinical trials: Sociodemographic characteristics of patients enrolled in interventional clinical trials within a large, NCORP-designated community oncology practice setting",
+                    "venue": "Journal of Clinical Oncology (conference abstract)",
+                    "year": "2025",
+                    "url": "https://doi.org/10.1200/jco.2025.43.16_suppl.1523"
+                  },
+                  {
+                    "title": "Impact of diagnostic workup location on time to treatment for patients with non-small cell lung cancer seen in the emergency department",
+                    "venue": "Journal of Clinical Oncology (conference abstract)",
+                    "year": "2025",
+                    "url": "https://doi.org/10.1200/jco.2025.43.16_suppl.e13518"
+                  },
+                  {
+                    "title": "Impact of diagnostic workup location on time to treatment for patients with non-small cell lung cancer seen in the emergency department",
+                    "venue": "JCO Oncology Practice (conference abstract)",
+                    "year": "2025",
+                    "url": "https://doi.org/10.1200/op.2025.21.10_suppl.580"
+                  },
+                  {
                     "title": "Clinical Validity and Utility of Circulating Tumor DNA (ctDNA) Testing in Advanced Non-small Cell Lung Cancer (aNSCLC): A Systematic Literature Review and Meta-analysis",
                     "venue": "Mol Diagn Ther",
                     "year": "2024",
@@ -5484,6 +5544,18 @@
                     "url": "https://doi.org/10.1200/jco.2024.42.16_suppl.11005"
                   },
                   {
+                    "title": "Sociodemographic and Clinical Predictors of Diagnosis of Lung Cancer in the Emergency Department in a Large, Integrated Health System",
+                    "venue": "Journal of Thoracic Oncology (conference abstract)",
+                    "year": "2024",
+                    "url": "https://doi.org/10.1016/j.jtho.2024.09.774"
+                  },
+                  {
+                    "title": "Low-dose immunotherapy for patients with cancer in low- and middle-income countries (LMIC): A needs assessment",
+                    "venue": "JCO Oncology Practice (conference abstract)",
+                    "year": "2024",
+                    "url": "https://doi.org/10.1200/op.2024.20.10_suppl.112"
+                  },
+                  {
                     "title": "Clinical validity and utility of circulating tumor DNA (ctDNA) testing in advanced non-small cell lung cancer (aNSCLC): a systematic literature review and meta-analysis",
                     "venue": "medRxiv",
                     "year": "2023",
@@ -5526,6 +5598,30 @@
                     "url": "https://doi.org/10.1200/op.2023.19.11_suppl.27"
                   },
                   {
+                    "title": "Consolidation EGFR-Tyrosine Kinase Inhibitor (TKI) vs. Durvalumab vs. Observation in Unresectable EGFR-Mutant Stage III NSCLC",
+                    "venue": "Journal of Thoracic Oncology (conference abstract)",
+                    "year": "2023",
+                    "url": "https://doi.org/10.1016/j.jtho.2023.09.236"
+                  },
+                  {
+                    "title": "Improving rates of referrals for fertility preservation among adult patients with cancer",
+                    "venue": "JCO Oncology Practice (conference abstract)",
+                    "year": "2023",
+                    "url": "https://doi.org/10.1200/op.2023.19.11_suppl.462"
+                  },
+                  {
+                    "title": "EGFR tyrosine kinase inhibitors (TKIs) versus durvalumab (durva) following concurrent chemoradiation (CRT) in unresectable EGFR-mutant non-small-cell lung cancer (NSCLC)",
+                    "venue": "Journal of Clinical Oncology (conference abstract)",
+                    "year": "2023",
+                    "url": "https://doi.org/10.1200/jco.2023.41.16_suppl.8567"
+                  },
+                  {
+                    "title": "Clinical Validity and Utility of Circulating Tumor DNA (ctDNA) Testing in Advanced Non-Small Cell Lung Cancer (aNSCLC): A Systematic Literature Review and Meta-Analysis",
+                    "venue": "Value in Health (conference abstract)",
+                    "year": "2023",
+                    "url": "https://doi.org/10.1016/j.jval.2023.03.1511"
+                  },
+                  {
                     "title": "Analysis of Serious Adverse Event Reporting for Patients Enrolled in Cancer Clinical Trials During the COVID-19 Pandemic",
                     "venue": "JAMA Oncol",
                     "year": "2022",
@@ -5556,6 +5652,12 @@
                     "url": "https://doi.org/10.1200/jco.2022.40.28_suppl.217"
                   },
                   {
+                    "title": "Between and within drug variation in copayments for common oral anti-cancer medications at an academic medical center",
+                    "venue": "Journal of Clinical Oncology (conference abstract)",
+                    "year": "2022",
+                    "url": "https://doi.org/10.1200/jco.2022.40.28_suppl.018"
+                  },
+                  {
                     "title": "Financial Toxicity of Cancer Care: An Analysis of Financial Burden in Three Distinct Health Care Systems",
                     "venue": "JCO Oncol Pract",
                     "year": "2021",
@@ -5578,6 +5680,18 @@
                     "venue": "Journal of Clinical Oncology (conference abstract)",
                     "year": "2021",
                     "url": "https://doi.org/10.1200/jco.2021.39.15_suppl.e18609"
+                  },
+                  {
+                    "title": "Evaluating changes in “good safety monitoring” for cancer clinical trial participants during the COVID-19 pandemic",
+                    "venue": "Journal of Clinical Oncology (conference abstract)",
+                    "year": "2021",
+                    "url": "https://doi.org/10.1200/jco.2020.39.28_suppl.217"
+                  },
+                  {
+                    "title": "Impact of Medicaid Enrollment on Mortality in Elderly Dual-Eligible Lung Cancer Patients",
+                    "venue": "Journal of Thoracic Oncology (conference abstract)",
+                    "year": "2021",
+                    "url": "https://doi.org/10.1016/j.jtho.2021.01.464"
                   },
                   {
                     "title": "Healthcare delivery interventions to reduce cancer disparities worldwide",
@@ -5671,7 +5785,7 @@
                   }
                 ],
                 "note": "Oncologist and health services researcher at Kaiser Permanente Northern California.",
-                "source": "Peer-reviewed papers indexed in PubMed, and conference abstracts from Crossref, October 2026.",
+                "source": "Peer-reviewed papers indexed in PubMed, and conference abstracts from Crossref, December 2026.",
                 "link": "https://pubmed.ncbi.nlm.nih.gov/?term=Ragavan+Meera+V%5Bau%5D&sort=date",
                 "linkLabel": "See the full, up-to-date list on PubMed"
               },
